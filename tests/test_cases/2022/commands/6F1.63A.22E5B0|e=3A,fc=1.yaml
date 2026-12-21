@@ -1,0 +1,8 @@
+command_id: 6F1.63A.22E5B0|e=3A,fc=1
+test_cases:
+- expected_values:
+    IX_GEAR_SHIFT: DRIVE
+  response: 63AF10462E5B005
+- expected_values:
+    IX_GEAR_SHIFT: PARK
+  response: 63AF10462E5B008

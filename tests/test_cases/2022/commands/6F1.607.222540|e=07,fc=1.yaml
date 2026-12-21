@@ -1,0 +1,11 @@
+command_id: 6F1.607.222540|e=07,fc=1
+test_cases:
+- expected_values:
+    IX_ODO: 97824
+  response: 607F106622540017E20
+- expected_values:
+    IX_ODO: 97836
+  response: 607F106622540017E2C
+- expected_values:
+    IX_ODO: 97846
+  response: 607F106622540017E36

@@ -1,0 +1,50 @@
+command_id: 6F1.607.22E553|e=07,fc=1
+test_cases:
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.806
+    IX_HVBAT_CELL_V_MIN_07: 3.798
+  response: |-
+    607F1100762E5530ED6
+    607F1210EDE
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.816
+    IX_HVBAT_CELL_V_MIN_07: 3.809
+  response: |-
+    607F1100762E5530EE1
+    607F1210EE8
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.824
+    IX_HVBAT_CELL_V_MIN_07: 3.818
+  response: |-
+    607F1100762E5530EEA
+    607F1210EF0
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.827
+    IX_HVBAT_CELL_V_MIN_07: 3.821
+  response: |-
+    607F1100762E5530EED
+    607F1210EF3
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.855
+    IX_HVBAT_CELL_V_MIN_07: 3.849
+  response: |-
+    607F1100762E5530F09
+    607F1210F0F
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.862
+    IX_HVBAT_CELL_V_MIN_07: 3.855
+  response: |-
+    607F1100762E5530F0F
+    607F1210F16
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.919
+    IX_HVBAT_CELL_V_MIN_07: 3.914
+  response: |-
+    607F1100762E5530F4A
+    607F1210F4F
+- expected_values:
+    IX_HVBAT_CELL_V_MAX_07: 3.997
+    IX_HVBAT_CELL_V_MIN_07: 3.992
+  response: |-
+    607F1100762E5530F98
+    607F1210F9D
