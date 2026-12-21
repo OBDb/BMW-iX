@@ -1,0 +1,11 @@
+command_id: 6F1.62A.22A9FB|e=2A,fc=1
+test_cases:
+- expected_values:
+    IX_12V: 11.914
+  response: 62AF10562A9FB2E8A
+- expected_values:
+    IX_12V: 14.59
+  response: 62AF10562A9FB38FE
+- expected_values:
+    IX_12V: 14.596
+  response: 62AF10562A9FB3904

@@ -1,0 +1,37 @@
+command_id: 6F1.630.22DB57|e=30,fc=1
+test_cases:
+- expected_values:
+    IX_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210009000003
+- expected_values:
+    IX_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121005BFFFF03
+- expected_values:
+    IX_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F12100D0000003
+- expected_values:
+    IX_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121036FFFFE03
+- expected_values:
+    IX_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121ED54FFF103
+- expected_values:
+    IX_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121F42AFFE503
+- expected_values:
+    IX_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FFA4FFFE03

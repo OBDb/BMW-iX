@@ -1,0 +1,14 @@
+command_id: 6F1.607.22E54A|e=07,fc=1
+test_cases:
+- expected_values:
+    IX_HVBAT_V_2: 9.94
+  response: 607F10562E54A03E2
+- expected_values:
+    IX_HVBAT_V_2: 10.06
+  response: 607F10562E54A03EE
+- expected_values:
+    IX_HVBAT_V_2: 355.85
+  response: 607F10562E54A8B01
+- expected_values:
+    IX_HVBAT_V_2: 360.03
+  response: 607F10562E54A8CA3
