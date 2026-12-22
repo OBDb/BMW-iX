@@ -7,8 +7,8 @@ test_cases:
     IX_HVBAT_V: 343.03
   response: 607F10562E54D85FF
 - expected_values:
-    IX_HVBAT_V: 350.75
-  response: 607F10562E54D8903
+    IX_HVBAT_V: 368.64
+  response: 607F10562E54D9000
 - expected_values:
     IX_HVBAT_V: 379.12
   response: 607F10562E54D9418

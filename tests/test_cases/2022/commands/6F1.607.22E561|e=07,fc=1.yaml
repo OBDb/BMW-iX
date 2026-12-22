@@ -1,30 +1,30 @@
 command_id: 6F1.607.22E561|e=07,fc=1
 test_cases:
 - expected_values:
-    IX_HVBAT_CURRENT: -0.07
+    IX_HVBAT_CURRENT: -0.01
   response: |-
     607F1100762E5610000
-    607F1210007
+    607F1210001
 - expected_values:
-    IX_HVBAT_CURRENT: -15.04
+    IX_HVBAT_CURRENT: -4.32
   response: |-
     607F1100762E5610000
-    607F12105E0
+    607F12101B0
 - expected_values:
-    IX_HVBAT_CURRENT: 149.42
+    IX_HVBAT_CURRENT: 298.35
   response: |-
     607F1100762E561FFFF
-    607F121C5A2
+    607F1218B75
 - expected_values:
     IX_HVBAT_CURRENT: 63.85
   response: |-
     607F1100762E561FFFF
     607F121E70F
 - expected_values:
-    IX_HVBAT_CURRENT: 38.39
+    IX_HVBAT_CURRENT: 39.17
   response: |-
     607F1100762E561FFFF
-    607F121F101
+    607F121F0B3
 - expected_values:
     IX_HVBAT_CURRENT: 0.78
   response: |-
