@@ -11,20 +11,20 @@ test_cases:
     607F1100762E5610000
     607F12101B0
 - expected_values:
-    IX_HVBAT_CURRENT: 298.35
+    IX_HVBAT_CURRENT: -45.18
   response: |-
     607F1100762E561FFFF
-    607F1218B75
+    607F12111A6
+- expected_values:
+    IX_HVBAT_CURRENT: -81.56
+  response: |-
+    607F1100762E561FFFF
+    607F1211FDC
 - expected_values:
     IX_HVBAT_CURRENT: 125.61
   response: |-
     607F1100762E561FFFF
     607F121CEEF
-- expected_values:
-    IX_HVBAT_CURRENT: 82.59
-  response: |-
-    607F1100762E561FFFF
-    607F121DFBD
 - expected_values:
     IX_HVBAT_CURRENT: 40.53
   response: |-
