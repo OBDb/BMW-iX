@@ -1,8 +1,8 @@
 command_id: 6F1.607.22E54D|e=07,fc=1
 test_cases:
 - expected_values:
-    IX_HVBAT_V: 339.47
-  response: 607F10562E54D849B
+    IX_HVBAT_V: 321.92
+  response: 607F10562E54D7DC0
 - expected_values:
     IX_HVBAT_V: 343.03
   response: 607F10562E54D85FF
